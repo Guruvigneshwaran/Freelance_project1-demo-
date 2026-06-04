@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content=" Tanjore Art Gallery — Authentic traditional Tanjore paintings handcrafted by master artisans. Shop premium religious art, custom commissions, and heritage masterpieces." />
+  <title> Tanjore Art Gallery | Authentic Traditional Paintings</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CURSOR GLOW
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-ornament">✦</span>
+        <span class="logo-text">Shop Name</span>
+        <span class="logo-sub">TANJORE ART GALLERY</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">Inquire Now</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-bg-pattern"></div>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-artwork-grid">
+      <div class="artwork-panel panel-1">
+        <img src="images/ganesh2.jpg" alt="Tanjore Painting" />
+        <div class="panel-gold-frame"></div>
+      </div>
+      <div class="artwork-panel panel-2">
+        <img src="images/Ganesh.webp" alt="Traditional Art" />
+        <div class="panel-gold-frame"></div>
+      </div>
+      <div class="artwork-panel panel-3">
+        <img src="images/m3.webp" alt="Heritage Artwork" />
+        <div class="panel-gold-frame"></div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-line"></span>
+        <span>Est. 1987 · Thanjavur, Tamil Nadu</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Where Divinity</span>
+        <span class="title-line title-italic">Meets Artistry</span>
+      </h1>
+      <p class="hero-desc">Each stroke is a prayer. Each gold leaf, a devotion. Authentic Tanjore paintings handcrafted
+        by master artisans carrying a 400-year-old tradition.</p>
+      <div class="hero-actions">
+        <a href="#collections" class="btn btn-gold">
+          <span>Explore Collection</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Commission a Piece</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">2,400<sup>+</sup></span>
+          <span class="stat-label">Artworks Created</span>
+        </div>
+        <div class="stat-divider">✦</div>
+        <div class="stat">
+          <span class="stat-num">38</span>
+          <span class="stat-label">Years of Heritage</span>
+        </div>
+        <div class="stat-divider">✦</div>
+        <div class="stat">
+          <span class="stat-num">64</span>
+          <span class="stat-label">Countries Reached</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll to Discover</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MARQUEE BAND
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="marquee-band">
+    <div class="marquee-track">
+      <span>Authentic Tanjore Art</span><span class="marquee-dot">✦</span>
+      <span>24K Gold Leaf Gilding</span><span class="marquee-dot">✦</span>
+      <span>Master Artisan Crafted</span><span class="marquee-dot">✦</span>
+      <span>Worldwide Shipping</span><span class="marquee-dot">✦</span>
+      <span>Custom Commissions</span><span class="marquee-dot">✦</span>
+      <span>Heritage Certified</span><span class="marquee-dot">✦</span>
+      <span>Authentic Tanjore Art</span><span class="marquee-dot">✦</span>
+      <span>24K Gold Leaf Gilding</span><span class="marquee-dot">✦</span>
+      <span>Master Artisan Crafted</span><span class="marquee-dot">✦</span>
+      <span>Worldwide Shipping</span><span class="marquee-dot">✦</span>
+      <span>Custom Commissions</span><span class="marquee-dot">✦</span>
+      <span>Heritage Certified</span><span class="marquee-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FEATURED COLLECTIONS
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section collections" id="collections">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Curated Masterpieces</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h2 class="section-title">Featured Collection</h2>
+      <p class="section-subtitle">Each painting is a universe of devotion — layered with 24-karat gold leaf, precious
+        gemstones, and centuries of tradition.</p>
+    </div>
+
+    <div class="collections-grid">
+
+      <div class="art-card reveal" data-delay="0">
+        <div class="art-card-image">
+          <img src="images/Ganesh.webp" alt="Lord Ganesha Tanjore Painting" />
+          <div class="art-card-overlay">
+            <a href="#contact" class="art-card-btn">Inquire About This Piece</a>
+          </div>
+          <div class="art-card-badge">Featured</div>
+        </div>
+        <div class="art-card-info">
+          <span class="art-card-category">Religious · Gold Leaf</span>
+          <h3 class="art-card-title">Ganesha Vijayadasami</h3>
+          <p class="art-card-desc">An extraordinary portrayal of Lord Ganesha with intricate 24K gold embossing,
+            semi-precious rubies, and traditional Lac work on a teakwood base.</p>
+          <div class="art-card-footer">
+            <span class="art-card-size">24" × 30" · Teakwood</span>
+            <a href="#contact" class="art-card-link">Request Price <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="art-card reveal" data-delay="150">
+        <div class="art-card-image">
+          <img src="images/gL.jpg" alt="Goddess Lakshmi Painting" />
+          <div class="art-card-overlay">
+            <a href="#contact" class="art-card-btn">Inquire About This Piece</a>
+          </div>
+          <div class="art-card-badge new">New Arrival</div>
+        </div>
+        <div class="art-card-info">
+          <span class="art-card-category">Religious · Premium</span>
+          <h3 class="art-card-title">Gaja Lakshmi Vaibhavam</h3>
+          <p class="art-card-desc">The goddess of abundance rendered in pure brilliance — floral halo embossed in gold,
+            emerald green silk backdrop, and hand-studded pearl borders.</p>
+          <div class="art-card-footer">
+            <span class="art-card-size">30" × 36" · Teakwood</span>
+            <a href="#contact" class="art-card-link">Request Price <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="art-card reveal" data-delay="300">
+        <div class="art-card-image">
+          <img src="images/k3.webp" alt="Lord Krishna Painting" />
+          <div class="art-card-overlay">
+            <a href="#contact" class="art-card-btn">Inquire About This Piece</a>
+          </div>
+        </div>
+        <div class="art-card-info">
+          <span class="art-card-category">Religious · Heritage</span>
+          <h3 class="art-card-title">Lord Krishna Painting</h3>
+          <p class="art-card-desc">A transcendent depiction of Lord Venkateshwara, adorned with real sapphires, raised
+            gesso ornaments, and hand-beaten gold leaf — a true heirloom piece.</p>
+          <div class="art-card-footer">
+            <span class="art-card-size">18" × 24" · Teakwood</span>
+            <a href="#contact" class="art-card-link">Request Price <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-cta reveal">
+      <a href="#gallery" class="btn btn-gold">
+        <span>View Full Gallery</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       WHY CHOOSE US
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section why-us">
+    <div class="why-us-inner">
+      <div class="why-us-left reveal">
+        <div class="section-eyebrow left">
+          <span class="eyebrow-line"></span>
+          <span>Our Promise</span>
+        </div>
+        <h2 class="section-title left">Crafted with<br /><em>Devotion &amp; Precision</em></h2>
+        <p class="why-us-text">Every painting leaving our studio carries the weight of a 400-year-old tradition. Our
+          master artisans have inherited techniques passed through generations, ensuring each creation is both a work of
+          art and a spiritual testament.</p>
+        <a href="#about" class="btn btn-gold mt-32">
+          <span>Our Story</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="why-us-right">
+        <div class="why-card reveal" data-delay="0">
+          <div class="why-icon"><i class="fa-solid fa-certificate"></i></div>
+          <div class="why-content">
+            <h4>Authenticity Certified</h4>
+            <p>Each painting comes with a signed certificate of authenticity and artist biography.</p>
+          </div>
+        </div>
+        <div class="why-card reveal" data-delay="100">
+          <div class="why-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+          <div class="why-content">
+            <h4>Handmade Excellence</h4>
+            <p>Zero machine-made shortcuts. Every stroke, every jewel, every gold leaf applied by master craftsmen.</p>
+          </div>
+        </div>
+        <div class="why-card reveal" data-delay="200">
+          <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+          <div class="why-content">
+            <h4>Precious Materials</h4>
+            <p>We use only 24-karat gold leaf, genuine semi-precious gemstones, and premium teakwood boards.</p>
+          </div>
+        </div>
+        <div class="why-card reveal" data-delay="300">
+          <div class="why-icon"><i class="fa-solid fa-box-open"></i></div>
+          <div class="why-content">
+            <h4>White-Glove Delivery</h4>
+            <p>Custom museum-grade packaging with insured worldwide shipping and end-to-end tracking.</p>
+          </div>
+        </div>
+        <div class="why-card reveal" data-delay="400">
+          <div class="why-icon"><i class="fa-solid fa-infinity"></i></div>
+          <div class="why-content">
+            <h4>Heirloom Durability</h4>
+            <p>Crafted to last centuries. Our paintings are made using time-tested techniques that resist aging.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section about" id="about">
+    <div class="about-inner">
+      <div class="about-image-side reveal">
+        <div class="about-img-main">
+          <img src="images/art_gallery.webp" alt="Master Artisan at work" />
+        </div>
+        <div class="about-img-accent">
+          <img src="images/art_gallery1.avif" alt="Tanjore Gold Detail" />
+        </div>
+        <div class="about-years-badge">
+          <span class="years-num">38</span>
+          <span class="years-text">Years of<br />Heritage</span>
+        </div>
+      </div>
+
+      <div class="about-text-side reveal" data-delay="200">
+        <div class="section-eyebrow left">
+          <span class="eyebrow-line"></span>
+          <span>Our Heritage</span>
+        </div>
+        <h2 class="section-title left">A Legacy Born in<br /><em>the Heart of Thanjavur</em></h2>
+        <p class="about-lead"> Tanjore Art Gallery was founded in 1987 by Smt. Devi Subramanian — herself a trained
+          artisan under the legendary masters of the Thanjavur tradition.</p>
+        <p class="about-body">The art of Tanjore painting originated in the 16th century under the patronage of the
+          Nayakas of Thanjavur. It is distinguished by its rich surface texture, vibrant colours, and surface
+          ornamentation using gold foil and precious gemstones. At Shop name, we honour every element of this heritage.
+        </p>
+        <p class="about-body">Today, our studio employs over 24 artisans — many from families who have practised this
+          art for five or more generations. Every painting is produced entirely by hand, from preparing the wooden base
+          to applying the final gold leaf and gemstone inlay.</p>
+
+        <div class="about-signatures">
+          <div class="signature-block">
+            <div class="signature-name"> Devi Subramanian</div>
+            <div class="signature-title">Founder & Master Artisan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       ART CATEGORIES
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section categories">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Browse by Theme</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h2 class="section-title">Art Categories</h2>
+    </div>
+
+    <div class="categories-grid">
+      <div class="cat-card reveal" data-delay="0">
+        <div class="cat-image">
+          <img src="images/muruga.jpg" alt="Religious Paintings" />
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <div class="cat-icon"><i class="fa-solid fa-om"></i></div>
+          <h3>Religious Paintings</h3>
+          <p>Deities rendered in divine gold — Ganesha, Lakshmi, Venkateshwara, Murugan, and more.</p>
+          <a href="#contact" class="cat-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="150">
+        <div class="cat-image">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=600&q=80" alt="Custom Commissions" />
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <div class="cat-icon"><i class="fa-solid fa-paintbrush"></i></div>
+          <h3>Custom Commissions</h3>
+          <p>Your chosen deity, your dimensions, your style — a bespoke masterpiece created just for you.</p>
+          <a href="#contact" class="cat-link">Commission Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="300">
+        <div class="cat-image">
+          <img src="images/return_gits.jpg" alt="Gift Collections" />
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <div class="cat-icon"><i class="fa-solid fa-gift"></i></div>
+          <h3>Gift Collections</h3>
+          <p>Elegantly packaged sets curated for weddings, housewarming, and corporate gifting.</p>
+          <a href="#contact" class="cat-link">View Sets <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="450">
+        <div class="cat-image">
+          <img src="images/krishna1.jpg" alt="Premium Masterpieces" />
+          <div class="cat-overlay"></div>
+        </div>
+        <div class="cat-content">
+          <div class="cat-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3>Premium Masterpieces</h3>
+          <p>Large-format collector pieces with real sapphires, emeralds, and rubies — true heirlooms.</p>
+          <a href="#contact" class="cat-link">View Collection <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       GALLERY SHOWCASE
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Visual Journey</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h2 class="section-title">The Gallery</h2>
+      <p class="section-subtitle">A glimpse into our studio's finest works — each one a testament to centuries of
+        devotion and artistry.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item g-tall reveal" data-delay="0">
+        <img src="images/art_gallery1.avif" alt="Tanjore Ganesha" />
+        <div class="gallery-item-overlay">
+          <span>Ganesha Vijayadasami</span>
+        </div>
+      </div>
+      <div class="gallery-item reveal" data-delay="100">
+        <img src="images/1.avif" alt="Goddess Lakshmi" />
+        <div class="gallery-item-overlay">
+          <span>Mahalakshmi Vaibhavam</span>
+        </div>
+      </div>
+      <div class="gallery-item reveal" data-delay="200">
+        <img src="images/Ganesh.webp" alt="Heritage Art" />
+        <div class="gallery-item-overlay">
+          <span>Navagraha Yantra</span>
+        </div>
+      </div>
+      <div class="gallery-item g-wide reveal" data-delay="150">
+        <img src="images/kriishna.webp" alt="Venkateshwara" />
+        <div class="gallery-item-overlay">
+          <span>Venkateshwara Govinda</span>
+        </div>
+      </div>
+      <div class="gallery-item reveal" data-delay="300">
+        <img src="images/gL.jpg" alt="Gold Detail" />
+        <div class="gallery-item-overlay">
+          <span>Saraswati Vandanam</span>
+        </div>
+      </div>
+      <div class="gallery-item reveal" data-delay="400">
+        <img src="images/m3.webp" alt="Traditional Painting" />
+        <div class="gallery-item-overlay">
+          <span>Murugan Vel Patham</span>
+        </div>
+      </div>
+      <div class="gallery-item reveal" data-delay="250">
+        <img src="images/ganeshh_1.webp" alt="Artist at work" />
+        <div class="gallery-item-overlay">
+          <span>Nataraja Panchakshara</span>
+        </div>
+      </div>
+      <div class="gallery-item reveal" data-delay="350">
+        <img src="images/krishna.webp" alt="Gift Collection" />
+        <div class="gallery-item-overlay">
+          <span>Radha Krishna Leela</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="lightbox-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImg" />
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PROCESS BAND
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="process-band">
+    <div class="process-inner">
+      <div class="process-step reveal" data-delay="0">
+        <div class="process-num">01</div>
+        <h4>Teakwood Preparation</h4>
+        <p>Premium teakwood boards are cleaned, sanded, and primed with chalk-gesso to create a smooth, durable surface.
+        </p>
+      </div>
+      <div class="process-arrow reveal" data-delay="50"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step reveal" data-delay="100">
+        <div class="process-num">02</div>
+        <h4>Sketch &amp; Layout</h4>
+        <p>The master artisan traces the composition with pencil — proportions guided by ancient Silpa Shastra canons.
+        </p>
+      </div>
+      <div class="process-arrow reveal" data-delay="150"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step reveal" data-delay="200">
+        <div class="process-num">03</div>
+        <h4>Gold Leaf Application</h4>
+        <p>24-karat gold leaf is carefully applied using lac paste, then burnished to a luminous, mirror-like finish.
+        </p>
+      </div>
+      <div class="process-arrow reveal" data-delay="250"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step reveal" data-delay="300">
+        <div class="process-num">04</div>
+        <h4>Gemstone Inlay</h4>
+        <p>Semi-precious stones — rubies, emeralds, pearls — are hand-set into the painting, adding depth and
+          brilliance.</p>
+      </div>
+      <div class="process-arrow reveal" data-delay="350"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="process-step reveal" data-delay="400">
+        <div class="process-num">05</div>
+        <h4>Final Painting</h4>
+        <p>Vibrant mineral pigments are applied, blending colour into the gold to create the painting's signature
+          radiance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section testimonials">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Collector Voices</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h2 class="section-title">What Our Collectors Say</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testi-card reveal" data-delay="0">
+        <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+        <p>"The Ganesha painting I commissioned for my home puja room is beyond words. The gold work catches the light
+          in the most divine way. True museum-quality artistry."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">SR</div>
+          <div class="testi-info">
+            <span class="testi-name">Suresh Ramachandran</span>
+            <span class="testi-loc">Singapore</span>
+          </div>
+          <div class="testi-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+              class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal" data-delay="150">
+        <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+        <p>"Ordered a large Lakshmi as a wedding gift. The packaging was impeccable, and the painting itself made the
+          couple cry with joy. The gemstone work is absolutely stunning."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">PM</div>
+          <div class="testi-info">
+            <span class="testi-name">Priya Mahadevan</span>
+            <span class="testi-loc">Dubai, UAE</span>
+          </div>
+          <div class="testi-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+              class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal" data-delay="300">
+        <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+        <p>"I've collected art from around the world, but nothing compares to the spiritual depth of a Tanjore piece.
+          The 24K gold leaf Venkateshwara in my study is a conversation piece every single day."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">AK</div>
+          <div class="testi-info">
+            <span class="testi-name">Anand Krishnamurthy</span>
+            <span class="testi-loc">New York, USA</span>
+          </div>
+          <div class="testi-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+              class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       INQUIRY / CONTACT
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left reveal">
+        <div class="section-eyebrow left">
+          <span class="eyebrow-line"></span>
+          <span>Get in Touch</span>
+        </div>
+        <h2 class="section-title left">Begin Your<br /><em>Masterpiece Journey</em></h2>
+        <p class="contact-lead">Whether you seek a devotional painting for your home, a bespoke commission, or a
+          meaningful corporate gift — we are here to create something extraordinary for you.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <span class="detail-label">Visit Our Studio</span>
+              <span class="detail-value">42, aaaa Street, xxxx Road,<br />Thanjavur, Tamil Nadu 613
+                001</span>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="detail-label">Call or WhatsApp</span>
+              <span class="detail-value">+91 72000 47203</span>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="detail-label">Email Us</span>
+              <span class="detail-value">inquire@shopnametanjore.com</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/917200047203?text=Hello%2C%20I%27m%20interested%20in%20a%20Tanjore%20painting"
+          target="_blank" class="whatsapp-btn">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Chat on WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="contact-right reveal" data-delay="200">
+        <form class="inquiry-form" id="inquiryForm" novalidate>
+          <div class="form-header">
+            <h3>Send an Inquiry</h3>
+            <p>We respond within 24 hours</p>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name <span>*</span></label>
+              <input type="text" id="fname" name="fname" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address <span>*</span></label>
+              <input type="email" id="femail" name="femail" placeholder="your@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fphone">Phone / WhatsApp</label>
+              <input type="tel" id="fphone" name="fphone" placeholder="+91 00000 00000" />
+            </div>
+            <div class="form-group">
+              <label for="ftype">Inquiry Type <span>*</span></label>
+              <select id="ftype" name="ftype" required>
+                <option value="" disabled selected>Select category</option>
+                <option>Religious Painting</option>
+                <option>Custom Commission</option>
+                <option>Gift Collection</option>
+                <option>Premium Masterpiece</option>
+                <option>Corporate Gifting</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label for="fsize">Preferred Size</label>
+            <input type="text" id="fsize" name="fsize" placeholder='e.g. 24" × 30" or describe your wall space' />
+          </div>
+
+          <div class="form-group full">
+            <label for="fmessage">Message <span>*</span></label>
+            <textarea id="fmessage" name="fmessage" rows="4"
+              placeholder="Tell us about the deity, occasion, or vision you have in mind..." required></textarea>
+          </div>
+
+          <button type="submit" class="form-submit btn btn-gold">
+            <span>Send Inquiry</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>Thank you! We'll be in touch within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-ornament">✦</span>
+          <span class="logo-text">Shop Name</span>
+          <span class="logo-sub">TANJORE ART GALLERY</span>
+        </a>
+        <p class="footer-tagline">Preserving the sacred art of Thanjavur since 1987. Each painting is a prayer in gold.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Collections</h5>
+        <ul>
+          <li><a href="#contact">Religious Paintings</a></li>
+          <li><a href="#contact">Custom Commissions</a></li>
+          <li><a href="#contact">Gift Collections</a></li>
+          <li><a href="#contact">Premium Masterpieces</a></li>
+          <li><a href="#contact">Corporate Gifting</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Contact</h5>
+        <address>
+          <p><i class="fa-solid fa-location-dot"></i> 42, Shop address,<br />Thanjavur, TN 613 001</p>
+          <p><i class="fa-solid fa-phone"></i> +91 72000472203</p>
+          <p><i class="fa-solid fa-envelope"></i> inquire@shopnametanjore.com</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <!-- <p>© 2025 Kanchana Tanjore Art Gallery. All rights reserved.</p> -->
+      <p class="footer-craft">Crafted with <i class="fa-solid fa-heart"></i> in Thanjavur, Tamil Nadu</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="./main.js"></script>
+</body>
+
+</html>
